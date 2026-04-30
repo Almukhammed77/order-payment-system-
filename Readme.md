@@ -34,7 +34,7 @@ URL: http://localhost:8080/orders
 Body:
 {
 "item": "Laptop",
-"amount": 50000.
+"amount": 50000
 }
 
 # Check Payment Status (GET)
